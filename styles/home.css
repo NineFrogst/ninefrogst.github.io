@@ -1,0 +1,149 @@
+@import url("./fonts.css");
+
+* {
+    transition: all 0.2s;
+    border: 0;
+    padding: 0;
+    margin: 0;
+}
+
+@keyframes floating {
+    0% {transform: translateY(-10px);}
+    100% {transform: translateY(10px);}
+}
+
+body {
+    background-color: antiquewhite;
+}
+
+div#hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div#hero-center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    animation: floating 3s ease-in-out 0s infinite alternate;
+}
+
+div#hero-center > img {
+    width:  320px;
+    height: 320px;
+}
+
+div#hero-center > p {
+    width: 100%;
+    display: block;
+    font-size: 16px;
+    text-align: justify;
+    text-justify: inter-character;
+    text-align-last: justify;
+    font-family: 'Lucida Console', monospace;
+}
+
+div#hero-center svg {
+    width: 32px;
+    height: 28px;
+    margin: 10px;
+}
+
+svg.hero-arrow > line {
+    stroke-width: 1px;
+    stroke: black;
+}
+
+footer {
+    display: block;
+    text-align: center;
+    font-size: 14px;
+    border: 1px solid gray;
+    border-radius: 12px;
+    padding: 4px;
+    margin: 4px;
+    background-color: lightgray;
+    color: gray;
+}
+
+
+
+div#shortcut {
+    height: 100vh;
+}
+
+div#shortcut-title {
+    height: 16vh;
+    display: flex;
+    position: relative;
+    align-items: center;
+}
+
+div#shortcut-title > p {
+    font-size: 10vh;
+    font-family: "方正粗雅宋", serif;
+    color: chocolate;
+    transform: translateX(-50%) scaleX(0.6) translateX(50%) translateX(16px);
+}
+
+div.ribbon {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    background-color: black;
+    height: 40%;
+    width: 100%;
+    transform: translateY(-50%);
+}
+
+div#shortcut-title-ribbon {
+    background-color: white;
+}
+
+ul#shortcut-list {
+    display: block;
+}
+
+ul#shortcut-list a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul#shortcut-list > li {
+    height: 16vh;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+ul#shortcut-list > li::before {
+    display: block;
+    content: " ";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    background-color: chocolate;
+    height: 40%;
+    width: 100%;
+    transform: translateY(-50%);
+    z-index: -1;
+}
+
+ul#shortcut-list > li > div {
+    height: 50%;
+    display: flex;
+    font-family: "方正粗雅宋", serif;
+    padding-left: 16px;
+}
+
+ul#shortcut-list > li > div.title {
+    align-items: center;
+    font-size: 5vh;
+}
+
+ul#shortcut-list > li > div.intro {
+    align-items: flex-start;
+    font-size: 2vh;
+}
